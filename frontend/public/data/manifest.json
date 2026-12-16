@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T02:30:51.267Z",
+  "updatedAt": "2026-12-16T17:27:22.377Z",
   "assets": [
     {
       "id": "bitcoin",
@@ -42,8 +42,8 @@
       "source": "yahoo:TSLA",
       "adjusted": true,
       "firstDate": "2010-06-29",
-      "lastDate": "2026-12-14",
-      "points": 4141
+      "lastDate": "2026-12-16",
+      "points": 4143
     },
     {
       "id": "nvidia",
@@ -53,8 +53,8 @@
       "source": "yahoo:NVDA",
       "adjusted": true,
       "firstDate": "1999-01-22",
-      "lastDate": "2026-12-14",
-      "points": 7017
+      "lastDate": "2026-12-16",
+      "points": 7019
     },
     {
       "id": "apple",
@@ -64,8 +64,8 @@
       "source": "yahoo:AAPL",
       "adjusted": true,
       "firstDate": "1990-01-02",
-      "lastDate": "2026-12-14",
-      "points": 9306
+      "lastDate": "2026-12-16",
+      "points": 9308
     },
     {
       "id": "amazon",
@@ -75,8 +75,8 @@
       "source": "yahoo:AMZN",
       "adjusted": true,
       "firstDate": "1997-05-15",
-      "lastDate": "2026-12-14",
-      "points": 7442
+      "lastDate": "2026-12-16",
+      "points": 7444
     },
     {
       "id": "google",
@@ -86,8 +86,8 @@
       "source": "yahoo:GOOGL",
       "adjusted": true,
       "firstDate": "2004-08-19",
-      "lastDate": "2026-12-14",
-      "points": 5616
+      "lastDate": "2026-12-16",
+      "points": 5618
     },
     {
       "id": "microsoft",
@@ -97,8 +97,8 @@
       "source": "yahoo:MSFT",
       "adjusted": true,
       "firstDate": "1990-01-02",
-      "lastDate": "2026-12-14",
-      "points": 9306
+      "lastDate": "2026-12-16",
+      "points": 9308
     },
     {
       "id": "netflix",
@@ -108,8 +108,8 @@
       "source": "yahoo:NFLX",
       "adjusted": true,
       "firstDate": "2002-05-23",
-      "lastDate": "2026-12-14",
-      "points": 6180
+      "lastDate": "2026-12-16",
+      "points": 6182
     },
     {
       "id": "gold",
@@ -130,8 +130,8 @@
       "source": "yahoo:^GSPC",
       "adjusted": false,
       "firstDate": "1990-01-02",
-      "lastDate": "2026-12-15",
-      "points": 9307
+      "lastDate": "2026-12-16",
+      "points": 9308
     }
   ],
   "failed": []
