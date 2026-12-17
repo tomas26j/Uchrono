@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T17:27:22.377Z",
+  "updatedAt": "2026-12-17T13:35:38.255Z",
   "assets": [
     {
       "id": "bitcoin",
@@ -9,8 +9,8 @@
       "source": "yahoo:BTC-USD",
       "adjusted": false,
       "firstDate": "2010-08-18",
-      "lastDate": "2026-12-16",
-      "points": 5965
+      "lastDate": "2026-12-17",
+      "points": 5966
     },
     {
       "id": "ethereum",
@@ -20,8 +20,8 @@
       "source": "yahoo:ETH-USD",
       "adjusted": false,
       "firstDate": "2017-11-09",
-      "lastDate": "2026-12-16",
-      "points": 3325
+      "lastDate": "2026-12-17",
+      "points": 3326
     },
     {
       "id": "dogecoin",
@@ -31,8 +31,8 @@
       "source": "yahoo:DOGE-USD",
       "adjusted": false,
       "firstDate": "2017-11-09",
-      "lastDate": "2026-12-16",
-      "points": 3325
+      "lastDate": "2026-12-17",
+      "points": 3326
     },
     {
       "id": "tesla",
@@ -119,8 +119,8 @@
       "source": "yahoo:GC=F",
       "adjusted": false,
       "firstDate": "2000-08-30",
-      "lastDate": "2026-12-16",
-      "points": 6601
+      "lastDate": "2026-12-17",
+      "points": 6602
     },
     {
       "id": "sp500",
