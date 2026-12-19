@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T13:08:43.827Z",
+  "updatedAt": "2026-12-19T12:37:44.461Z",
   "assets": [
     {
       "id": "bitcoin",
@@ -9,8 +9,8 @@
       "source": "yahoo:BTC-USD",
       "adjusted": false,
       "firstDate": "2010-08-18",
-      "lastDate": "2026-12-18",
-      "points": 5967
+      "lastDate": "2026-12-19",
+      "points": 5968
     },
     {
       "id": "ethereum",
@@ -20,8 +20,8 @@
       "source": "yahoo:ETH-USD",
       "adjusted": false,
       "firstDate": "2017-11-09",
-      "lastDate": "2026-12-18",
-      "points": 3327
+      "lastDate": "2026-12-19",
+      "points": 3328
     },
     {
       "id": "dogecoin",
@@ -31,8 +31,8 @@
       "source": "yahoo:DOGE-USD",
       "adjusted": false,
       "firstDate": "2017-11-09",
-      "lastDate": "2026-12-18",
-      "points": 3327
+      "lastDate": "2026-12-19",
+      "points": 3328
     },
     {
       "id": "tesla",
@@ -42,8 +42,8 @@
       "source": "yahoo:TSLA",
       "adjusted": true,
       "firstDate": "2010-06-29",
-      "lastDate": "2026-12-17",
-      "points": 4144
+      "lastDate": "2026-12-18",
+      "points": 4145
     },
     {
       "id": "nvidia",
@@ -53,8 +53,8 @@
       "source": "yahoo:NVDA",
       "adjusted": true,
       "firstDate": "1999-01-22",
-      "lastDate": "2026-12-17",
-      "points": 7020
+      "lastDate": "2026-12-18",
+      "points": 7021
     },
     {
       "id": "apple",
@@ -64,8 +64,8 @@
       "source": "yahoo:AAPL",
       "adjusted": true,
       "firstDate": "1990-01-02",
-      "lastDate": "2026-12-17",
-      "points": 9309
+      "lastDate": "2026-12-18",
+      "points": 9310
     },
     {
       "id": "amazon",
@@ -75,8 +75,8 @@
       "source": "yahoo:AMZN",
       "adjusted": true,
       "firstDate": "1997-05-15",
-      "lastDate": "2026-12-17",
-      "points": 7445
+      "lastDate": "2026-12-18",
+      "points": 7446
     },
     {
       "id": "google",
@@ -86,8 +86,8 @@
       "source": "yahoo:GOOGL",
       "adjusted": true,
       "firstDate": "2004-08-19",
-      "lastDate": "2026-12-17",
-      "points": 5619
+      "lastDate": "2026-12-18",
+      "points": 5620
     },
     {
       "id": "microsoft",
@@ -97,8 +97,8 @@
       "source": "yahoo:MSFT",
       "adjusted": true,
       "firstDate": "1990-01-02",
-      "lastDate": "2026-12-17",
-      "points": 9309
+      "lastDate": "2026-12-18",
+      "points": 9310
     },
     {
       "id": "netflix",
@@ -108,8 +108,8 @@
       "source": "yahoo:NFLX",
       "adjusted": true,
       "firstDate": "2002-05-23",
-      "lastDate": "2026-12-17",
-      "points": 6183
+      "lastDate": "2026-12-18",
+      "points": 6184
     },
     {
       "id": "gold",
@@ -130,8 +130,8 @@
       "source": "yahoo:^GSPC",
       "adjusted": false,
       "firstDate": "1990-01-02",
-      "lastDate": "2026-12-17",
-      "points": 9309
+      "lastDate": "2026-12-18",
+      "points": 9310
     }
   ],
   "failed": []
