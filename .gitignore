@@ -89,3 +89,8 @@ frontend/node_modules/.cache/default-development/4.pack
 frontend/public/DATA-CRUDA-STOCKS_clean.csv
 frontend/public/GOLD-DATA.csv
 frontend/public/S&P500-DATA.csv
+
+# Environment files
+.env
+.env.*
+!.env.example
